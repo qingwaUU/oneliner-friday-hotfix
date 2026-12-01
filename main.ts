@@ -1,3 +1,4 @@
+// One-line hotfix note: pushed straight to prod late Friday to dodge Monday.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
